@@ -1,3 +1,6 @@
+APP INSTALLATION LINK: https://expo.dev/accounts/hydrahey/projects/focusflow-ai/builds/f4258232-94d0-4126-9919-8641b0b85d56 
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
